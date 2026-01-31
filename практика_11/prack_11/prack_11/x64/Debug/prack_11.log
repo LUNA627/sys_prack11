@@ -1,0 +1,3 @@
+﻿  prack_11.cpp
+C:\Users\LUNA0_0\Desktop\СИСТЕМНОЕ\практика_11\prack_11\prack_11.cpp(84,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  prack_11.vcxproj -> C:\Users\LUNA0_0\Desktop\СИСТЕМНОЕ\практика_11\prack_11\x64\Debug\prack_11.exe
